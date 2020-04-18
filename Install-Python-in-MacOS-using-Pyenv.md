@@ -24,4 +24,13 @@ Add the following line to the configuration file
 $ echo -e 'if command -v pyenv 1>/dev/null 2>&1; then\n  eval "$(pyenv init -)"\nfi' >> 
 ```
 
-
+- Remove aliases and confirm pyenv is managing Python 3 version
+```
+$ exec $0
+$ which python
+/Users/xxxxxx/.pyenv/shims/python
+$ python -V
+Python 3.x.x
+$ pip -V
+pip xx.x.x from /Users/xxxx/.pyenv/versions/x.x.x/lib/python3.x/site-packages/pip (python 3.x)
+```
